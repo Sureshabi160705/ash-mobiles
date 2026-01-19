@@ -2,7 +2,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     const list = document.getElementById("orderList");
 
-    const res = await fetch("http://127.0.0.1:5000/api/orders/all");
+    const res = await fetch("https://ash-mobiles-backend.onrender.com/api/orders/all");
     const orders = await res.json();
 
     list.innerHTML = "";
@@ -65,7 +65,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 });
 
 function updateStatus(id, status) {
-    fetch("http://127.0.0.1:5000/api/orders/update-status", {
+    fetch("https://ash-mobiles-backend.onrender.com/api/orders/update-status", {
         method: "PUT",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ id, status })

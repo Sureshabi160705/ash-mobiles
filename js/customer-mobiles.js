@@ -1,5 +1,5 @@
 async function loadMobiles() {
-    const res = await fetch("http://127.0.0.1:5000/api/mobiles/");
+    const res = await fetch("https://ash-mobiles-backend.onrender.com/api/mobiles/");
     const mobiles = await res.json();
 
     const list = document.getElementById("mobileList");
